@@ -1,6 +1,6 @@
 const course = {
-  checkoutUrl: '',
-  atendeiaFormKey: '',
+  checkoutUrl: 'https://www.systemautoparts.com.br/curso-de-reparo-da-caixa-de-direcao-hidraulica-chevrolet-astra-dhb/',
+  atendeiaFormKey: '257643cf8d3143d7aae024fb11c67204c71bfc8230464d',
   presentationUrl: '',
 };
 
